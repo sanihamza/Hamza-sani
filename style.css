@@ -1,0 +1,27 @@
+.idn{
+   color: white;
+   display: block;
+   margin-right: 150px;
+}
+.psw{
+   color: white;
+   display: block;
+   margin-right: 160px;
+}
+.btn{
+   color: white;
+}
+.fpsw{
+   color: black;
+   display: block;
+   text-align: right;
+}
+.container{
+   width: 350px;
+   background-color: #ca1d4b98;
+   padding: 5px;
+   padding-bottom: 40px;
+}
+.hdn{
+   color: white;
+}
